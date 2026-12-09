@@ -14,8 +14,6 @@ AI빅데이터공학을 전공하고 있습니다. 일상에서 불편한 일이
 - **평가**: 데스크톱 작업 12개를 두 방식으로 각각 3회씩 실행
 - **결과**: 스크린샷 방식 대비 **API 비용 43.9% 절감** (`$3.48 → $1.95`)
 
-[![같은 계산기 작업을 스크린샷 방식과 접근성 트리 방식으로 수행하는 비교 GIF](https://raw.githubusercontent.com/csk200387/ComputerUseOptimizer/main/docs/images/compare_motion.gif)](https://github.com/csk200387/ComputerUseOptimizer)
-
 ### [AnniCal · 기념일 도감](https://www.annical.me/) — 세계 기념일 큐레이션
 
 - **서비스**: 세계 각지의 기념일을 한곳에서 찾아볼 수 있는 웹 서비스 운영
